@@ -1,6 +1,6 @@
 ---
 title: Frenchtown
 url: /frenchtown/
-latitude: 40.527
-longitude: -75.059
+latitude: 40.526
+longitude: -75.061
 ---
